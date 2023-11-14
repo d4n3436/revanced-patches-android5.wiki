@@ -1,0 +1,3 @@
+- Seekbar thumbnail doesn't appear on livestreams
+- Opening the video settings menu crashes the app when the app version is spoofed to 17.06.34+ (This is an app-related issue and not caused by a patch)
+- "Hide shorts player subscriptions button" option doesn't work
