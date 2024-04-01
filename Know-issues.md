@@ -1,4 +1,4 @@
 - Seekbar thumbnail doesn't appear on livestreams
-- Videos on the feed are unclickable. It might be possible to fix this with a patch but I'm not sure if it's feasible at all. The current workaround is to add the videos into a playlist and watch them there.
+- Videos on the feed are unclickable when you log in. It might be possible to fix this with a patch but I'm not sure if it's feasible at all. The current workaround is to add the videos into a playlist and watch them there.
 - Opening the video settings menu crashes the app when the app version is spoofed to 17.06.34+ (This is an app-related issue and not caused by a patch)
 - "Hide shorts player subscriptions button" option doesn't work
